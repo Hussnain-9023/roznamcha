@@ -56,11 +56,8 @@ Replace this picture with your own. Add one entry of your own in the app, take a
 ## AI log
 
 ### Entry 1: two solutions, compared
-**(a summary of it):** I asked AI for level 2 ai help to help me and explain in all seven TODOs...
 
-- **What was wrong or missing, and how I found it:** Solution A passed all 7 tests in entry_queries_test.dart. Solution B also passed all 7. I found no bug in either. At first my entry_queries.dart still had the starter's empty TODOs, so the search and sort tests failed; I found this by reading the test output.
-- **What I changed:** I kept Solution A because it is shorter, faster, and I can explain it.
-- **One thing I learned:** sort changes the list it is called on, so I must sort a copy made with [...entries].
+From this week, AI may write code with you (AI Level 2), and you keep a log of how you used it. The log is the file `AI_LOG.md`, next to this README. The handout says what goes in it.
 
 ## Next weeks
 
